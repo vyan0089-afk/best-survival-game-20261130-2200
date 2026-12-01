@@ -1,8 +1,8 @@
 # Ember Isle — Survive the Long Night
 
-[![make.fun](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/c/best-survival-game-20261130-2200)
-[![rank](https://make.fun/badge/best-survival-game-20261130-2200/vyan0089-afk/survival-game-20261130/rank.svg)](https://make.fun/c/best-survival-game-20261130-2200)
-[![reward](https://make.fun/badge/best-survival-game-20261130-2200/vyan0089-afk/survival-game-20261130/reward.svg)](https://make.fun/c/best-survival-game-20261130-2200)
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/vyan0089-afk/best-survival-game-20261130-2200/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/vyan0089-afk/best-survival-game-20261130-2200/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
 A 2D survival game for the make.fun **best-survival-game-20261130-2200** bounty.
 Rani the castaway is stranded on Ember Isle. Gather wood, stone, berries and
